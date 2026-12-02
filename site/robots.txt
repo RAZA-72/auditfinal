@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /app-
+Disallow: /report.html
+Disallow: /login.html
+Disallow: /signup.html
+Disallow: /checkout.html
+
+Sitemap: https://YOUR-DOMAIN/sitemap.xml

@@ -1,0 +1,10 @@
+node_modules/
+public/
+data/
+outbox/
+.env
+.env.*
+!.env.example
+.vercel
+*.log
+.DS_Store

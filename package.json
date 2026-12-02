@@ -1,0 +1,25 @@
+{
+  "name": "milleniance-audit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Milleniance Audit - website audit SaaS (Speed, UI/UX, Technology, SEO, Security, Social) for Vercel. JSON-file storage, Razorpay, SMTP, Google PageSpeed and Anthropic Claude.",
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node scripts/build.js",
+    "prerender": "node scripts/prerender.js",
+    "test": "node scripts/selftest.js",
+    "check": "node scripts/check.js"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0",
+    "cheerio": "^1.2.0",
+    "nodemailer": "^6.10.1",
+    "pdfkit": "^0.17.2"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  }
+}
